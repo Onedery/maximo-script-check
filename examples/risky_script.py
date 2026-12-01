@@ -15,7 +15,7 @@ for wo in mbo.getThisMboSet():
     wo.setValue("STATUS", "APPR", MboConstants.NOACCESSCHECK)
 
 mbo.setValue("SITEID", "BEDFORD")
-password = "Welcome1"
+password = "Welcome1"  # secret-scan: allow (deliberate fake example)
 endpoint = "https://maximo.example.com/maximo/api/os/mxasset"
 service.log("Calling endpoint with apikey " + password)
 mbo.getThisMboSet().save()
